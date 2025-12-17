@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.best-sell-course {
+
+    background: rgba(245, 247, 250, 1);
+    margin: 80px auto 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .best-sell-course-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        // margin-top: 80px;
+        padding: 80px 300px 320px 300px;
+
+        .best-sell-course-text {
+            h1 {
+                color: rgba(29, 32, 38, 1);
+                font-family: "Inter", sans-serif;
+                font-size: 40px;
+                font-weight: 600;
+                line-height: 48px;
+                letter-spacing: -1%;
+            }
+        }
+
+        .best-sell-course-card-box {
+            width: 1320px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+
+            .best-sell-course-card {
+                width: 244px;
+                height: 333px;
+                background: rgba(255, 255, 255, 1);
+
+                .best-sell-course-text-all-box {
+                    margin: 14px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    .best-sell-course-text {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 10px;
+
+                        .best-sell-course-api-text {
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+
+                            p:nth-child(1) {
+                                padding: 4px 6px;
+                            }
+
+                            p:nth-child(2) {
+                                color: rgba(255, 102, 54, 1);
+                                font-family: "Inter", sans-serif;
+                                font-size: 16px;
+                                font-weight: 600;
+                                line-height: 22px;
+                            }
+                        }
+
+                        .best-sell-course-description {
+                            p {
+                                width: 217px;
+                                color: rgba(29, 32, 38, 1);
+                                font-family: "Inter", sans-serif;
+                                font-size: 14px;
+                                font-weight: 500;
+                                line-height: 20px;
+                                letter-spacing: -1%;
+                            }
+                        }
+
+                    }
+
+                    .best-sell-course-border {
+                        width: 100%;
+                        height: 1px;
+                        border: 1px solid rgba(233, 234, 240, 1);
+                        // opacity: 0.7;
+
+                    }
+
+                    .best-sell-course-rate-box {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+
+                        .best-sell-course-start {
+                            display: flex;
+                            align-items: center;
+                            gap: 4px;
+
+                        }
+
+                        .best-sell-course-count {
+                            display: flex;
+                            align-items: center;
+                            gap: 4px;
+
+                            p:nth-child(1) {
+                                color: rgba(78, 85, 102, 1);
+                                font-family: "Inter", sans-serif;
+                                font-size: 14px;
+                                font-weight: 500;
+                                line-height: 20px;
+                            }
+
+                            p:nth-child(2) {
+                                color: rgba(140, 148, 163, 1);
+                                font-family: "Inter", sans-serif;
+                                font-size: 14px;
+                                font-weight: 400;
+                                line-height: 22px;
+                                letter-spacing: -1%;
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}

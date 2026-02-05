@@ -1,130 +1,171 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
 
 .category {
-    width: 1320px;
-    margin: 80px auto 0 auto;
+  width: 1320px;
+  margin: 80px auto 0 auto;
 
-    .cateogry-box {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 40px;
+  .cateogry-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
 
-        .category-text {
-            h1 {
-                color: rgba(29, 32, 38, 1);
-                font-family: "Inter", sans-serif;
-                font-size: 40px;
-                font-weight: 600;
-                line-height: 48px;
-                letter-spacing: -1%;
-            }
-        }
-
-        .category-cards-box {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 23px;
-
-            .category-cards {
-                width: 312px;
-                height: 104px;
-                display: flex;
-                align-items: center;
-                gap: 20px;
-                padding: 20px;
-
-                div {
-                    display: flex;
-                    flex-direction: column;
-                    align-items: start;
-                    gap: 8px;
-
-                    h3 {
-                        color: rgba(29, 32, 38, 1);
-                        font-family: "Inter", sans-serif;
-                        font-size: 16px;
-                        font-weight: 500;
-                        line-height: 22px;
-                    }
-
-                    p {
-                        color: rgba(110, 116, 133, 1);
-                        font-family: "Inter", sans-serif;
-                        font-size: 14px;
-                        font-weight: 400;
-                        line-height: 22px;
-                        letter-spacing: -1%;
-                    }
-                }
-            }
-
-            .category-active {
-                width: 312px;
-                height: 104px;
-                display: flex;
-                align-items: center;
-                gap: 20px;
-                padding: 20px;
-                box-shadow: 0px 12px 32px 0px rgba(29, 32, 38, 0.1);
-                transition:  0.3s linear;
-
-                div {
-                    display: flex;
-                    flex-direction: column;
-                    align-items: start;
-                    gap: 8px;
-
-                    h3 {
-                        color: rgba(29, 32, 38, 1);
-                        font-family: "Inter", sans-serif;
-                        font-size: 16px;
-                        font-weight: 500;
-                        line-height: 22px;
-                    }
-
-                    p {
-                        color: rgba(110, 116, 133, 1);
-                        font-family: "Inter", sans-serif;
-                        font-size: 14px;
-                        font-weight: 400;
-                        line-height: 22px;
-                        letter-spacing: -1%;
-                    }
-                }
-            }
-        }
-
-        .browse-all-box {
-            .browse-all-box {
-                display: flex;
-                align-items: center;
-                gap: 12px;
-
-                p {
-                    color: rgba(78, 85, 102, 1);
-
-                    font-family: "Inter", sans-serif;
-                    font-size: 14px;
-                    font-weight: 400;
-                    line-height: 22px;
-                    letter-spacing: -1%;
-                }
-
-                button {
-                    display: flex;
-                    align-items: center;
-
-                    color: rgba(255, 102, 54, 1);
-                    font-family: "Inter", sans-serif;
-                    font-size: 14px;
-                    font-weight: 500;
-                    line-height: 20px;
-                    letter-spacing: -1%;
-                    border: none;
-                    background-color: transparent;
-                }
-            }
-        }
+    .category-text h1 {
+      color: #1d2026;
+      font-family: "Inter", sans-serif;
+      font-size: 40px;
+      font-weight: 600;
+      line-height: 48px;
+      letter-spacing: -1%;
+      text-align: center;
     }
+
+    .category-cards-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 23px;
+      justify-content: flex-start;
+
+      .category-cards,
+      .category-active {
+        width: 312px;
+        height: 104px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+
+        div {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 8px;
+
+          h3 {
+            color: #1d2026;
+            font-family: "Inter", sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 22px;
+          }
+
+          p {
+            color: #6e7485;
+            font-family: "Inter", sans-serif;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 22px;
+            letter-spacing: -1%;
+          }
+        }
+      }
+
+      .category-active {
+        box-shadow: 0px 12px 32px rgba(29, 32, 38, 0.1);
+        transition: 0.3s linear;
+      }
+    }
+
+    .browse-all-box .browse-all-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      p {
+        color: #4e5566;
+        font-family: "Inter", sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+      }
+
+      button {
+        display: flex;
+        align-items: center;
+        color: #ff6636;
+        font-family: "Inter", sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+        border: none;
+        background: transparent;
+      }
+    }
+  }
+}
+
+/* ================= TABLET (1024px dan kichik) ================= */
+@media (max-width: 1024px) {
+  .category {
+    width: 100%;
+    padding: 0 60px;
+
+    .category-cards-box {
+      flex-direction: column; /* COLUMN bo‘lib pastga tushadi */
+      align-items: center;
+      gap: 20px;
+
+      .category-cards,
+      .category-active {
+        width: 80%; /* containerga sig‘sin */
+        max-width: 400px;
+      }
+    }
+  }
+}
+
+/* ================= SMALL TABLET / MOBILE (768px dan kichik) ================= */
+@media (max-width: 768px) {
+  .category {
+    padding: 0 32px;
+
+    .category-text h1 {
+      font-size: 32px;
+      line-height: 38px;
+    }
+
+    .category-cards-box {
+      gap: 15px;
+
+      .category-cards,
+      .category-active {
+        width: 100%;
+        max-width: 320px;
+      }
+    }
+  }
+}
+
+/* ================= MOBILE (480px dan kichik) ================= */
+@media (max-width: 480px) {
+  .category {
+    padding: 0 16px;
+
+    .category-text h1 {
+      font-size: 26px;
+      line-height: 32px;
+    }
+
+    .category-cards-box {
+      .category-cards,
+      .category-active {
+        width: 100%;
+        max-width: 280px;
+      }
+    }
+
+    .browse-all-box .browse-all-box {
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+
+      button {
+        font-size: 13px;
+      }
+
+      p {
+        font-size: 13px;
+      }
+    }
+  }
 }

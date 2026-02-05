@@ -1,4 +1,4 @@
-import RenderComponent from "./components/RenderComponent.";
+import RenderComponent from "./components/RenderComponent.jsx";
 
 function App() {
   return (

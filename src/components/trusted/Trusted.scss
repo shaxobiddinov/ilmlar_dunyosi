@@ -1,0 +1,110 @@
+.trusted {
+  width: 100%;
+  margin: 100px auto 0 auto;
+  box-sizing: border-box;
+
+  .trusted-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    flex-wrap: wrap; // small screens uchun
+
+    .trusted-title {
+      h1 {
+        color: #1d2026;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 40px;
+        letter-spacing: -1%;
+      }
+
+      p {
+        width: 312px;
+        color: rgba(110, 116, 133, 1);
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 22px;
+        letter-spacing: -1%;
+      }
+    }
+
+    .trusted-card-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      width: 872px;
+      justify-content: center;
+
+      .trusted-card {
+        width: 200px;
+        height: 100px;
+        box-shadow: 0px 0px 32px 0px rgba(9, 26, 68, 0.07);
+        background: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+  }
+}
+
+/* ================= TABLET (1024px dan kichik) ================= */
+@media (max-width: 1024px) {
+  .trusted {
+    .trusted-box {
+      gap: 40px;
+      flex-direction: column;
+
+      .trusted-title {
+        text-align: center;
+      }
+
+      .trusted-card-box {
+        width: 100%;
+        justify-content: center;
+
+        .trusted-card {
+          width: 45%; // 2 ustun tablet uchun
+          max-width: 200px;
+        }
+      }
+    }
+  }
+}
+
+/* ================= MOBILE (480px dan kichik) ================= */
+@media (max-width: 480px) {
+  .trusted {
+    margin: 60px auto 0 auto;
+    .trusted-box {
+      gap: 30px;
+      flex-direction: column;
+
+      .trusted-title {
+        h1 {
+          font-size: 26px;
+          line-height: 32px;
+        }
+
+        p {
+          width: 100%;
+        }
+      }
+
+      .trusted-card-box {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+
+        .trusted-card {
+          width: 100%;
+          max-width: 280px;
+        }
+      }
+    }
+  }
+}

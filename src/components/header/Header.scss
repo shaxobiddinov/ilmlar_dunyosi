@@ -1,53 +1,138 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
 
 .header {
-    width: 1920px;
-    height: 548px;
-    margin: 21px auto;
+  width: 100%;
+  max-width: 1920px;
+  margin: 21px auto 0 auto;
+}
 
-    .header-box {
-        display: flex;
-        align-items: center;
-        justify-content: center;
+/* MAIN WRAPPER */
+.header-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 0 32px;
+}
 
-        .header-text {
-            display: flex;
-            flex-direction: column;
-            gap: 40px;
-            
-            h1 {
-                width: 648px;
-                color: rgba(29, 32, 38, 1);
-                font-family: "Inter", sans-serif;
-                font-size: 72px;
-                font-weight: 600;
-                line-height: 74px;
-                letter-spacing: -2%;
-            }
+/* TEXT SIDE */
+.header-text {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 650px;
+}
 
-            p {
-                width: 648px;
-                color: rgba(78, 85, 102, 1);
-                font-family: "Inter", sans-serif;
-                font-size: 24px;
-                font-weight: 400;
-                line-height: 32px;
-            }
+.header-text h1 {
+  font-family: "Inter", sans-serif;
+  font-size: 72px;
+  font-weight: 600;
+  line-height: 74px;
+  letter-spacing: -2%;
+  color: #1d2026;
+}
 
-            button {
-                width: 198px;
-                height: 56px;
-                background: rgba(255, 102, 54, 1);
-                border: none;
-                color: rgba(255, 255, 255, 1);
-                font-family: "Inter", sans-serif;
-                font-size: 18px;
-                font-weight: 600;
-                line-height: 56px;
-                letter-spacing: -1%;
-                text-transform: capitalize;
-            }
-        }
+.header-text p {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  color: #4e5566;
+}
 
-    }
+/* BUTTON / LINK */
+.browse-all-box-info {
+  width: 490px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: rgb(70, 77, 97);
+  border-radius: 5px;
+}
+
+/* IMAGE SIDE */
+.header-img {
+  max-width: 600px;
+}
+
+.header-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ============ LARGE DESKTOP ============ */
+@media (min-width: 1600px) {
+  .header-box {
+    max-width: 1600px;
+    margin: 0 auto;
+  }
+
+  .header-text h1 {
+    font-size: 76px;
+  }
+
+  .header-text p {
+    font-size: 26px;
+  }
+}
+
+/* ============ LAPTOP ============ */
+@media (max-width: 1200px) {
+  .header-box {
+    gap: 40px;
+  }
+
+  .header-text h1 {
+    font-size: 60px;
+    line-height: 64px;
+  }
+
+  .header-text p {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+/* ============ TABLET ============ */
+@media (max-width: 768px) {
+  .header-box {
+    flex-direction: column;
+    text-align: center;
+    gap: 32px;
+  }
+
+  .header-text {
+    align-items: center;
+  }
+
+  .browse-all-box-info {
+    width: 100%;
+    max-width: 360px;
+  }
+}
+
+/* ============ MOBILE ============ */
+@media (max-width: 480px) {
+  .header-box {
+    padding: 0 16px;
+  }
+
+  .header-text h1 {
+    font-size: 34px;
+    line-height: 40px;
+  }
+
+  .header-text p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .browse-all-box-info {
+    font-size: 16px;
+  }
 }

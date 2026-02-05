@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import "./Category.scss"
 import CategoryApi from './Category'
 function Category() {
-    const [category, setCategory] = useState(false)
+    const [category, setCategory] = useState(null)
     return (
         <div className='category'>
             {CategoryApi.map((categoryItems) =>
@@ -12,12 +12,12 @@ function Category() {
                             <h1 key={textItem.id}>{textItem.text}</h1>
                         )}
                     </div>
-                    <div className="category-cards-box">
+                    <div className="category-cards-box" >
                         {categoryItems.categoryApiCards.map((cardItems) =>
-                            <div className={category === cardItems.id ? "category-active" : "category-cards"} 
-                            onClick={() => setCategory(cardItems.id)}
-                            style={{ backgroundColor: cardItems.cardColor }}
-
+                            <div className={category === cardItems.id ? "category-active" : "category-cards"}
+                                onClick={() => setCategory(cardItems.id)}
+                                style={{ backgroundColor: cardItems.cardColor }}
+                                key={cardItems.id}
                             >
                                 <img src={cardItems.img} alt="" />
                                 <div>
@@ -29,7 +29,7 @@ function Category() {
                     </div>
                     <div className="browse-all-box">
                         {categoryItems.browseAll.map((browserItems) =>
-                            <div className="browse-all-box">
+                            <div className="browse-all-box" key={browserItems.id}>
                                 <p>{browserItems.text}</p>
                                 <button>{browserItems.route} <img src={browserItems.browseIcon} alt="" /></button>
                             </div>
@@ -37,6 +37,7 @@ function Category() {
                     </div>
                 </div>
             )}
+            {/* matematika qo'shilmedi  */}
         </div>
     )
 }

@@ -1,0 +1,278 @@
+.top-instructor {
+  width: 100%;
+  max-width: min(1480px, 95vw);
+  min-height: auto;
+  margin: clamp(40px, 8vw, 100px) auto 0 auto;
+  border: 1px solid rgba(233, 234, 240, 1);
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0 clamp(16px, 2vw, 20px);
+
+  .top-instructor-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(20px, 3vw, 40px);
+    width: 100%;
+    padding: clamp(20px, 3vw, 40px) 0;
+    box-sizing: border-box;
+
+    .top-instructor-title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      
+      p {
+        color: #1d2026;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        font-size: clamp(24px, 3.5vw, 40px);
+        line-height: 1.2;
+        text-align: center;
+        margin: 0;
+      }
+    }
+
+    .top-instructor-card-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: clamp(16px, 2vw, 25px);
+      width: 100%;
+      max-width: 1400px;
+
+      .top-instructor-card {
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+        background: #fff;
+        border: 1px solid rgba(233, 234, 240, 1);
+        display: flex;
+        flex-direction: column;
+        gap: clamp(8px, 1vw, 12px);
+        box-sizing: border-box;
+        transition: transform 0.2s ease;
+
+        &:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .top-instructor-card-img {
+          width: 100%;
+          aspect-ratio: 1 / 1;
+          overflow: hidden;
+
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 4px;
+          }
+        }
+
+        .top-instructor-card-items {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: clamp(8px, 1vw, 11px);
+          padding: 0 clamp(8px, 1vw, 12px) clamp(12px, 1.5vw, 16px);
+          width: 100%;
+          box-sizing: border-box;
+
+          .top-instructor-card-name {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 2px;
+
+            p {
+              margin: 0;
+            }
+
+            p:nth-child(1) {
+              color: #1d2026;
+              font-family: "Inter", sans-serif;
+              font-weight: 500;
+              font-size: clamp(14px, 1.2vw, 16px);
+              line-height: 1.4;
+            }
+
+            p:nth-child(2) {
+              color: rgba(140, 148, 163, 1);
+              font-family: "Inter", sans-serif;
+              font-weight: 400;
+              font-size: clamp(12px, 1vw, 14px);
+              line-height: 1.5;
+              letter-spacing: -0.01em;
+            }
+          }
+
+          .top-instructor-card-border {
+            width: 100%;
+            height: 1px;
+            background: rgba(233, 234, 240, 1);
+          }
+
+          .top-instructor-card-rating {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: clamp(8px, 1vw, 12px);
+
+            .top-instructor-card-rate-icon,
+            .top-instructor-card-rate-count {
+              display: flex;
+              align-items: center;
+              gap: clamp(3px, 0.5vw, 5px);
+
+              p {
+                margin: 0;
+                white-space: nowrap;
+              }
+
+              p:nth-child(1) {
+                color: rgba(78, 85, 102, 1);
+                font-family: "Inter", sans-serif;
+                font-weight: 500;
+                font-size: clamp(12px, 1vw, 14px);
+                line-height: 1.4;
+                letter-spacing: -0.01em;
+              }
+
+              p:nth-child(2) {
+                color: rgba(140, 148, 163, 1);
+                font-family: "Inter", sans-serif;
+                font-weight: 400;
+                font-size: clamp(12px, 1vw, 14px);
+                line-height: 1.5;
+                letter-spacing: -0.01em;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .top-instructor-top-text {
+      display: flex;
+      align-items: center;
+      gap: clamp(4px, 1vw, 8px);
+      flex-wrap: wrap;
+      justify-content: center;
+      width: 100%;
+
+      p {
+        margin: 0;
+      }
+
+      p:nth-child(1) {
+        color: rgba(110, 116, 133, 1);
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: clamp(12px, 1vw, 14px);
+        line-height: 1.5;
+        letter-spacing: -0.01em;
+      }
+
+      p:nth-child(2) {
+        display: flex;
+        align-items: center;
+        gap: clamp(4px, 0.8vw, 8px);
+        color: rgba(255, 102, 54, 1);
+        font-family: "Inter", sans-serif;
+        font-weight: 500;
+        font-size: clamp(12px, 1vw, 14px);
+        line-height: 1.4;
+        cursor: pointer;
+        transition: color 0.2s ease;
+
+        &:hover {
+          color: rgba(235, 82, 34, 1);
+        }
+      }
+    }
+  }
+}
+
+/* ================= CONTAINER QUERIES FOR FINE CONTROL ================= */
+@container (max-width: 1200px) {
+  .top-instructor-card-box {
+    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)) !important;
+  }
+}
+
+/* ================= LARGE TABLETS & SMALL DESKTOPS ================= */
+@media (max-width: 1200px) {
+  .top-instructor {
+    border: none;
+
+    .top-instructor-box {
+      .top-instructor-card-box {
+        grid-template-columns: repeat(auto-fit, minmax(min(200px, 45%), 1fr));
+        gap: clamp(16px, 2.5vw, 20px);
+      }
+    }
+  }
+}
+
+/* ================= TABLETS ================= */
+@media (max-width: 768px) {
+  .top-instructor {
+    .top-instructor-box {
+      .top-instructor-card-box {
+        grid-template-columns: repeat(auto-fit, minmax(min(180px, 45%), 1fr));
+        
+        .top-instructor-card {
+          max-width: 100%;
+        }
+      }
+    }
+  }
+}
+
+/* ================= MOBILE DEVICES ================= */
+@media (max-width: 600px) {
+  .top-instructor {
+    .top-instructor-box {
+      .top-instructor-card-box {
+        grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+      }
+    }
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+  .top-instructor {
+    .top-instructor-box {
+      .top-instructor-card-box {
+        grid-template-columns: 1fr;
+        
+        .top-instructor-card {
+          max-width: 100%;
+        }
+      }
+
+      .top-instructor-top-text {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  }
+}
+
+/* ================= VERY SMALL SCREENS ================= */
+@media (max-width: 360px) {
+  .top-instructor {
+    .top-instructor-box {
+      .top-instructor-title p {
+        font-size: clamp(20px, 6vw, 24px);
+      }
+    }
+  }
+}

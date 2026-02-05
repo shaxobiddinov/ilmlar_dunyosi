@@ -6,23 +6,24 @@ const NavigationApi = [
         NavText: [
             {
                 id: 0,
-                text: "Home"
+                text: "Uy"
+            },
+            {
+                id: 1,
+                text: "Kurslar"
             },
             {
                 id: 2,
-                text: "Courses"
+                text: "Biz haqimzda"
             },
             {
                 id: 3,
-                text: "About"
+                text: "O'qituvchi bo'ling"
             },
             {
                 id: 4,
-                text: "Contact"
-            },
-            {
-                id: 5,
-                text: "Become an Instructor"
+                text: "Aloqa"
+                // 1 50 170 56 77 2: 50 170 30 77
             }
         ]
     }

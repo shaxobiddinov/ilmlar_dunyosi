@@ -6,9 +6,9 @@ function FirstNav() {
   return (
     <div className="first-navbar">
       {FirstNavApi.map((firstNavApi) =>
-        <div className="first-navbar-box">
+        <div className="first-navbar-box" key={firstNavApi.id}>
           {firstNavApi.logo.map((logo) =>
-            <div className="first-navbar-icon">
+            <div className="first-navbar-icon" key={logo.id}>
               <img src={logo.img} alt={logo.alt} />
               <p>{logo.logoText}</p>
             </div>
@@ -16,8 +16,8 @@ function FirstNav() {
           <div className="first-navbar-input">
             {firstNavApi.logoInput.map((LogoInput) =>
               <div className="first-navbar-api-input" key={LogoInput.id}>
-                <input type="text" placeholder={LogoInput.text} />
-                <img src={LogoInput.icon} alt="" />
+                {/* <input type="text" placeholder={LogoInput.text} /> */}
+                {/* <img src={LogoInput.icon} alt="" /> */}
               </div>
             )}
           </div>
